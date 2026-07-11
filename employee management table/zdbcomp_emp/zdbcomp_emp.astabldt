@@ -1,0 +1,17 @@
+@EndUserText.label : 'emplyoo table'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdbcomp_emp {
+
+  key client : abap.clnt not null;
+  key emp_id : zde_dee_srn not null;
+  first_name : zde_dee_smn;
+  last_name  : zde_dee_smn;
+  @AbapCatalog.foreignKey.screenCheck : true
+  dept_id    : zde_dee_srn
+    with foreign key zdbcomp_dept
+      where dept_id = zdbcomp_emp.dept_id;
+
+}

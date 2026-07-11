@@ -1,0 +1,5 @@
+@EndUserText.label: 'service definition'
+define service Zsd_dee_de {
+  expose zc_comp_dept as Department;
+  expose zc_comp_emp  as Employee;
+}

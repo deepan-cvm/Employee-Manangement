@@ -1,0 +1,13 @@
+@EndUserText.label : 'database table'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdbcomp_dept {
+
+  key client  : abap.clnt not null;
+  key dept_id : zde_dee_srn not null;
+  dept_name   : zde_dee_sna;
+  location    : zde_dee_loc;
+
+}
